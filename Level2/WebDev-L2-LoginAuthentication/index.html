@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Authentication | Oasis Infobyte Level 2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1 id="title">Welcome Back</h1>
+  <p id="subtitle" class="subtitle">Login to your account</p>
+
+  <div id="auth-view">
+    <div class="tabs">
+      <button id="login-tab" class="tab active" type="button">Login</button>
+      <button id="register-tab" class="tab" type="button">Register</button>
+    </div>
+
+    <form id="auth-form">
+      <label id="name-field" class="field hidden">
+        Full name
+        <input id="name" type="text" placeholder="Enter your full name" autocomplete="name">
+      </label>
+      <label class="field">
+        Email
+        <input id="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+      </label>
+      <label class="field">
+        Password
+        <span class="password-wrap">
+          <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <button id="toggle-password" type="button">Show</button>
+        </span>
+      </label>
+      <p id="message" class="message" role="alert"></p>
+      <button id="submit-button" class="submit" type="submit">Login</button>
+    </form>
+    <p class="note">Demo project: accounts are stored only in this browser using localStorage. Never use a real password here.</p>
+  </div>
+
+  <div id="dashboard-view" class="hidden">
+    <div class="avatar" id="avatar">U</div>
+    <h2 id="welcome"></h2>
+    <p id="dashboard-email" class="subtitle"></p>
+    <p class="success">You are logged in successfully.</p>
+    <button id="logout" class="submit" type="button">Logout</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

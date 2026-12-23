@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin.">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="converter-card" aria-labelledby="page-title">
+      <div class="heading">
+        <div class="thermometer" aria-hidden="true"><span></span></div>
+        <div>
+          <p class="eyebrow">Web Development · Level 1</p>
+          <h1 id="page-title">Temperature Converter</h1>
+          <p>Convert between Celsius, Fahrenheit and Kelvin instantly.</p>
+        </div>
+      </div>
+
+      <form id="converter-form" novalidate>
+        <div class="field">
+          <label for="temperature">Temperature value</label>
+          <input
+            id="temperature"
+            name="temperature"
+            type="text"
+            inputmode="decimal"
+            autocomplete="off"
+            placeholder="Example: 37"
+            aria-describedby="error-message"
+          >
+        </div>
+
+        <fieldset class="field">
+          <legend>Convert from</legend>
+          <div class="unit-options">
+            <label><input type="radio" name="unit" value="celsius" checked><span>°C<small>Celsius</small></span></label>
+            <label><input type="radio" name="unit" value="fahrenheit"><span>°F<small>Fahrenheit</small></span></label>
+            <label><input type="radio" name="unit" value="kelvin"><span>K<small>Kelvin</small></span></label>
+          </div>
+        </fieldset>
+
+        <p id="error-message" class="error" role="alert" aria-live="polite"></p>
+
+        <div class="actions">
+          <button class="convert-button" type="submit">Convert Temperature</button>
+          <button class="clear-button" id="clear-button" type="button">Clear</button>
+        </div>
+      </form>
+
+      <section class="results" aria-labelledby="results-title">
+        <h2 id="results-title">Converted values</h2>
+        <div class="result-grid">
+          <article class="result-card celsius">
+            <span>Celsius</span>
+            <strong id="result-celsius">— °C</strong>
+          </article>
+          <article class="result-card fahrenheit">
+            <span>Fahrenheit</span>
+            <strong id="result-fahrenheit">— °F</strong>
+          </article>
+          <article class="result-card kelvin">
+            <span>Kelvin</span>
+            <strong id="result-kelvin">— K</strong>
+          </article>
+        </div>
+        <p class="result-note" id="result-note">Enter a value, choose its unit and press Convert.</p>
+      </section>
+
+      
+    </section>
+
+    <footer>
+      <p>Built with HTML, CSS and vanilla JavaScript.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
